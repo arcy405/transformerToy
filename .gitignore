@@ -1,0 +1,12 @@
+# Virtual environments
+venv/
+.venv/
+env/
+transformer1/venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
